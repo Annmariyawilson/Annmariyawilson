@@ -60,7 +60,6 @@ Building scalable web applications and intelligent AI-powered solutions.
 
 
 
-
 <h2 align="center">🏆 Certifications & Achievements</h2>
 
 <p align="center">
@@ -72,20 +71,20 @@ Building scalable web applications and intelligent AI-powered solutions.
 
 <h3 align="center">📜 Professional Certificates</h3>
 
-<table>
+<table align="center">
 <tr>
-<td width="50%" align="center">
+<td align="center" width="180">
 <img src="./assets/certificates/annmariyawilsonpython.png"
-     width="100%" alt="Python Certificate"/>
+     width="140" alt="Python Certificate"/>
 <br/>
 <b>Python</b>
 <br/>
 <sub>Programming Certificate</sub>
 </td>
 
-<td width="50%" align="center">
+<td align="center" width="180">
 <img src="./assets/certificates/excellence_award.jpg"
-     width="100%" alt="Excellence Award"/>
+     width="140" alt="Excellence Award"/>
 <br/>
 <b>Excellence Award</b>
 <br/>
@@ -98,56 +97,54 @@ Building scalable web applications and intelligent AI-powered solutions.
 
 <h3 align="center">🤖 Artificial Intelligence & Cloud Certifications</h3>
 
-<table>
+<table align="center">
 <tr>
-<td width="50%" align="center">
+<td align="center" width="180">
 <img src="./assets/certificates/ai-foundations.png"
-     width="100%" alt="AI Foundations"/>
+     width="140" alt="AI Foundations"/>
 <br/>
 <b>AI Foundations</b>
 </td>
 
-<td width="50%" align="center">
+<td align="center" width="180">
 <img src="./assets/certificates/generative-ai-fundamentals.jpg"
-     width="100%" alt="Generative AI Fundamentals"/>
+     width="140" alt="Generative AI Fundamentals"/>
 <br/>
 <b>Generative AI Fundamentals</b>
 </td>
-</tr>
 
-<tr>
-<td width="50%" align="center">
+<td align="center" width="180">
 <img src="./assets/certificates/google-cloud-intro-generative-ai.png"
-     width="100%" alt="Google Cloud Introduction to Generative AI"/>
+     width="140" alt="Google Cloud Introduction to Generative AI"/>
 <br/>
 <b>Introduction to Generative AI</b>
 <br/>
 <sub>Google Cloud</sub>
 </td>
+</tr>
 
-<td width="50%" align="center">
+<tr>
+<td align="center" width="180">
 <img src="./assets/certificates/google-cloud-intro-llms.png"
-     width="100%" alt="Google Cloud Introduction to LLMs"/>
+     width="140" alt="Google Cloud Introduction to LLMs"/>
 <br/>
 <b>Introduction to LLMs</b>
 <br/>
 <sub>Google Cloud</sub>
 </td>
-</tr>
 
-<tr>
-<td width="50%" align="center">
+<td align="center" width="180">
 <img src="./assets/certificates/ibm-introduction-to-llms.png"
-     width="100%" alt="IBM Introduction to LLMs"/>
+     width="140" alt="IBM Introduction to LLMs"/>
 <br/>
 <b>Introduction to LLMs</b>
 <br/>
 <sub>IBM</sub>
 </td>
 
-<td width="50%" align="center">
+<td align="center" width="180">
 <img src="./assets/certificates/generative-ai-badge.png"
-     width="100%" alt="Generative AI Badge"/>
+     width="140" alt="Generative AI Badge"/>
 <br/>
 <b>Generative AI Badge</b>
 <br/>
@@ -156,52 +153,20 @@ Building scalable web applications and intelligent AI-powered solutions.
 </tr>
 </table>
 
-<br/>
-
-<p align="center">
-  <i>Continuously learning and exploring new technologies.</i>
-</p>
-
----
-
-
-
-
-## 🚀 Featured Projects
-
-### 1. ChatCV.ai
-AI-powered resume builder with ATS analysis, AI content generation and mock interviews.
-
-### 2. Zyvest Capital
-Full-stack trading platform with multi-role dashboards, KYC and financial workflows.
-
-### 3. Kalangara Paint House
-Business website with enquiry management and WhatsApp PDF automation.
-
-### 4. Chill Master UAE
-Responsive HVAC business website.
-
-### 5. AI Interview Assessment Platform
-AI-powered resume analysis, personalized interview questions and automated candidate assessment.
-
----
-
-
-
 ## 📊 GitHub Statistics
 
 <div align="center">
 
 <img width="48%"
-src="https://github-readme-stats.vercel.app/api?username=Annmariyawilson&show_icons=true&theme=tokyonight&hide_border=true"/>
+src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Annmariyawilson&theme=tokyonight"/>
 
 <img width="48%"
-src="https://github-readme-streak-stats.herokuapp.com/?user=Annmariyawilson&theme=tokyonight&hide_border=true"/>
+src="https://streak-stats.demolab.com?user=Annmariyawilson&theme=tokyonight&hide_border=true"/>
 
 <br/>
 
-<img width="60%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Annmariyawilson&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="48%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Annmariyawilson&theme=tokyonight"/>
 
 </div>
 
