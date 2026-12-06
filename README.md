@@ -75,7 +75,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="./public/assets/certificates/annmariyawilsonpython.png"
+<img src="./assets/certificates/annmariyawilsonpython.png"
      width="100%" alt="Python Certificate"/>
 <br/>
 <b>Python</b>
@@ -84,7 +84,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 </td>
 
 <td width="50%" align="center">
-<img src="./public/assets/certificates/excellence_award.jpg"
+<img src="./assets/certificates/excellence_award.jpg"
      width="100%" alt="Excellence Award"/>
 <br/>
 <b>Excellence Award</b>
@@ -101,14 +101,14 @@ Building scalable web applications and intelligent AI-powered solutions.
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="./public/assets/certificates/ai-foundations.png"
+<img src="./assets/certificates/ai-foundations.png"
      width="100%" alt="AI Foundations"/>
 <br/>
 <b>AI Foundations</b>
 </td>
 
 <td width="50%" align="center">
-<img src="./public/assets/certificates/generative-ai-fundamentals.jpg"
+<img src="./assets/certificates/generative-ai-fundamentals.jpg"
      width="100%" alt="Generative AI Fundamentals"/>
 <br/>
 <b>Generative AI Fundamentals</b>
@@ -117,7 +117,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 
 <tr>
 <td width="50%" align="center">
-<img src="./public/assets/certificates/google-cloud-intro-generative-ai.png"
+<img src="./assets/certificates/google-cloud-intro-generative-ai.png"
      width="100%" alt="Google Cloud Introduction to Generative AI"/>
 <br/>
 <b>Introduction to Generative AI</b>
@@ -126,7 +126,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 </td>
 
 <td width="50%" align="center">
-<img src="./public/assets/certificates/google-cloud-intro-llms.png"
+<img src="./assets/certificates/google-cloud-intro-llms.png"
      width="100%" alt="Google Cloud Introduction to LLMs"/>
 <br/>
 <b>Introduction to LLMs</b>
@@ -137,7 +137,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 
 <tr>
 <td width="50%" align="center">
-<img src="./public/assets/certificates/ibm-introduction-to-llms.png"
+<img src="./assets/certificates/ibm-introduction-to-llms.png"
      width="100%" alt="IBM Introduction to LLMs"/>
 <br/>
 <b>Introduction to LLMs</b>
@@ -146,7 +146,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 </td>
 
 <td width="50%" align="center">
-<img src="./public/assets/certificates/generative-ai-badge.png"
+<img src="./assets/certificates/generative-ai-badge.png"
      width="100%" alt="Generative AI Badge"/>
 <br/>
 <b>Generative AI Badge</b>
