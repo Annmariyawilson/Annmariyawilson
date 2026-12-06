@@ -1,14 +1,11 @@
-
 <div align="center">
 
-# Hi, I'm Annmariya Wilson 👋
+<!-- Animated Top Wave Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180§ion=header&text=Annmariya%20Wilson&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineer&descAlignY=58&descSize=18" width="100%"/>
 
-### Full Stack Developer | AI Engineer
+<br/>
 
-Building scalable web applications and intelligent AI-powered solutions.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/annmariya-wilson)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge)](https://github.com/Annmariyawilson)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/annmariya-wilson)
 
 </div>
 
@@ -60,20 +57,20 @@ Building scalable web applications and intelligent AI-powered solutions.
 
 
 
-<h2 align="center">🏆 Certifications & Achievements</h2>
+<h2>🏆 Certifications & Achievements</h2>
 
-<p align="center">
+<p>
   A collection of my professional certifications, technical learning
   achievements and AI credentials.
 </p>
 
 <br/>
 
-<h3 align="center">📜 Professional Certificates</h3>
+<h3>📜 Professional Certificates</h3>
 
-<table align="center">
+<table>
 <tr>
-<td align="center" width="180">
+<td width="180">
 <img src="./assets/certificates/annmariyawilsonpython.png"
      width="140" alt="Python Certificate"/>
 <br/>
@@ -82,7 +79,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 <sub>Programming Certificate</sub>
 </td>
 
-<td align="center" width="180">
+<td width="180">
 <img src="./assets/certificates/excellence_award.jpg"
      width="140" alt="Excellence Award"/>
 <br/>
@@ -95,25 +92,25 @@ Building scalable web applications and intelligent AI-powered solutions.
 
 <br/>
 
-<h3 align="center">🤖 Artificial Intelligence & Cloud Certifications</h3>
+<h3>🤖 Artificial Intelligence & Cloud Certifications</h3>
 
-<table align="center">
+<table>
 <tr>
-<td align="center" width="180">
+<td width="180">
 <img src="./assets/certificates/ai-foundations.png"
      width="140" alt="AI Foundations"/>
 <br/>
 <b>AI Foundations</b>
 </td>
 
-<td align="center" width="180">
+<td width="180">
 <img src="./assets/certificates/generative-ai-fundamentals.jpg"
      width="140" alt="Generative AI Fundamentals"/>
 <br/>
 <b>Generative AI Fundamentals</b>
 </td>
 
-<td align="center" width="180">
+<td width="180">
 <img src="./assets/certificates/google-cloud-intro-generative-ai.png"
      width="140" alt="Google Cloud Introduction to Generative AI"/>
 <br/>
@@ -124,7 +121,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 </tr>
 
 <tr>
-<td align="center" width="180">
+<td width="180">
 <img src="./assets/certificates/google-cloud-intro-llms.png"
      width="140" alt="Google Cloud Introduction to LLMs"/>
 <br/>
@@ -133,7 +130,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 <sub>Google Cloud</sub>
 </td>
 
-<td align="center" width="180">
+<td width="180">
 <img src="./assets/certificates/ibm-introduction-to-llms.png"
      width="140" alt="IBM Introduction to LLMs"/>
 <br/>
@@ -142,7 +139,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 <sub>IBM</sub>
 </td>
 
-<td align="center" width="180">
+<td width="180">
 <img src="./assets/certificates/generative-ai-badge.png"
      width="140" alt="Generative AI Badge"/>
 <br/>
@@ -155,7 +152,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<div>
 
 <img width="48%"
 src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Annmariyawilson&theme=tokyonight"/>
