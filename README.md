@@ -69,92 +69,63 @@ Passionate about building quality products, exploring emerging technologies and 
   achievements and AI credentials.
 </p>
 
-<br/>
-
 <h3>📜 Professional Certificates</h3>
 
 <table>
-<tr>
-<td width="180">
-<img src="./assets/certificates/annmariyawilsonpython.png"
-     width="140" alt="Python Certificate"/>
-<br/>
-<b>Python</b>
-<br/>
-<sub>Programming Certificate</sub>
-</td>
-
-<td width="180">
-<img src="./assets/certificates/excellence_award.jpg"
-     width="140" alt="Excellence Award"/>
-<br/>
-<b>Excellence Award</b>
-<br/>
-<sub>Achievement Recognition</sub>
-</td>
-</tr>
+  <tr>
+    <td align="center" valign="top" width="175">
+      <a href="https://annmariyawilson.vercel.app/">
+        <img src="./assets/certificates/annmariyawilsonpython.png" height="90" alt="Python Certificate"/>
+      </a>
+      <br/>
+      <sub><nobr><b>Python</b></nobr><br/><nobr>Programming</nobr></sub>
+    </td>
+    <td align="center" valign="top" width="175">
+      <a href="https://annmariyawilson.vercel.app/">
+        <img src="./assets/certificates/excellence_award.jpg" height="90" alt="Excellence Award"/>
+      </a>
+      <br/>
+      <sub><nobr><b>Excellence Award</b></nobr><br/><nobr>Academic Honor</nobr></sub>
+    </td>
+    <td align="center" valign="top" width="175">
+      <a href="https://annmariyawilson.vercel.app/">
+        <img src="./assets/certificates/generative-ai-fundamentals.jpg" height="90" alt="Generative AI Fundamentals"/>
+      </a>
+      <br/>
+      <sub><nobr><b>Gen AI Fundamentals</b></nobr><br/><nobr>Databricks</nobr></sub>
+    </td>
+  </tr>
 </table>
-
-<br/>
 
 <h3>🤖 Artificial Intelligence & Cloud Certifications</h3>
 
 <table>
-<tr>
-<td width="180">
-<img src="./assets/certificates/ai-foundations.png"
-     width="140" alt="AI Foundations"/>
-<br/>
-<b>AI Foundations</b>
-</td>
-
-<td width="180">
-<img src="./assets/certificates/generative-ai-fundamentals.jpg"
-     width="140" alt="Generative AI Fundamentals"/>
-<br/>
-<b>Generative AI Fundamentals</b>
-</td>
-
-<td width="180">
-<img src="./assets/certificates/google-cloud-intro-generative-ai.png"
-     width="140" alt="Google Cloud Introduction to Generative AI"/>
-<br/>
-<b>Introduction to Generative AI</b>
-<br/>
-<sub>Google Cloud</sub>
-</td>
-</tr>
-
-<tr>
-<td width="180">
-<img src="./assets/certificates/google-cloud-intro-llms.png"
-     width="140" alt="Google Cloud Introduction to LLMs"/>
-<br/>
-<b>Introduction to LLMs</b>
-<br/>
-<sub>Google Cloud</sub>
-</td>
-
-<td width="180">
-<img src="./assets/certificates/ibm-introduction-to-llms.png"
-     width="140" alt="IBM Introduction to LLMs"/>
-<br/>
-<b>Introduction to LLMs</b>
-<br/>
-<sub>IBM</sub>
-</td>
-
-<td width="180">
-<img src="./assets/certificates/generative-ai-badge.png"
-     width="140" alt="Generative AI Badge"/>
-<br/>
-<b>Generative AI Badge</b>
-<br/>
-<sub>AI Achievement</sub>
-</td>
-</tr>
+  <tr>
+    <td align="center" valign="top" width="175">
+      <a href="https://annmariyawilson.vercel.app/">
+        <img src="./assets/certificates/ai-foundations.png" height="90" alt="AI Foundations"/>
+      </a>
+      <br/>
+      <sub><nobr><b>AI Foundations</b></nobr><br/><nobr>OpenAI Academy</nobr></sub>
+    </td>
+    <td align="center" valign="top" width="175">
+      <a href="https://annmariyawilson.vercel.app/">
+        <img src="./assets/certificates/google-cloud-intro-generative-ai.png" height="90" alt="Google Cloud Introduction to Generative AI"/>
+      </a>
+      <br/>
+      <sub><nobr><b>Intro to Gen AI</b></nobr><br/><nobr>Google Cloud</nobr></sub>
+    </td>
+    <td align="center" valign="top" width="175">
+      <a href="https://annmariyawilson.vercel.app/">
+        <img src="./assets/certificates/ibm-introduction-to-llms.png" height="90" alt="IBM Introduction to LLMs"/>
+      </a>
+      <br/>
+      <sub><nobr><b>Intro to LLMs</b></nobr><br/><nobr>IBM SkillsBuild</nobr></sub>
+    </td>
+  </tr>
 </table>
 
+---
 ## 📊 GitHub Statistics
 
 <div>
