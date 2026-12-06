@@ -11,13 +11,18 @@
 
 ---
 
-## 👩‍💻 About Me
+## 👨‍💻 About Me
 
-- Full Stack Developer with 3 years of development experience.
-- Experienced in MERN and MEAN stack development.
-- Building AI-powered applications using LLMs, RAG and Gemini API.
-- Interested in scalable applications, automation and cloud technologies.
-- Based in Dubai, UAE.
+I'm a Full Stack Developer and AI Application Developer with 3 years of experience building high-performance, responsive web applications and scalable digital solutions. A BCA graduate from Kannur University, experienced in frontend and backend development, e-commerce platforms, business websites, trading platforms and AI-powered applications.
+
+- 💻 Development: Frontend, Backend, Full Stack and AI Application Development.
+- 🎨 UI Development: Figma-to-UI conversion, responsive design and modern user interfaces.
+- 🛒 Web Solutions: E-commerce, Shopify stores, business websites and trading platforms.
+- ⚡ Optimization: High-performance websites, SEO implementation and website optimization.
+- ☁️ Deployment & Automation: AWS hosting, Docker, integrations and workflow automation.
+- 🤝 Teamwork: Agile methodologies, collaboration, problem-solving and continuous learning.
+
+Passionate about building quality products, exploring emerging technologies and continuously improving my development skills.
 
 ---
 
@@ -155,15 +160,7 @@
 <div>
 
 <img width="48%"
-src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Annmariyawilson&theme=tokyonight"/>
-
-<img width="48%"
 src="https://streak-stats.demolab.com?user=Annmariyawilson&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="48%"
-src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Annmariyawilson&theme=tokyonight"/>
 
 </div>
 
