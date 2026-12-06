@@ -75,7 +75,7 @@ Building scalable web applications and intelligent AI-powered solutions.
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="./public/assets/education/Annmariya%20Wilson%20-%20Python.png"
+<img src="./public/assets/education/annmariyawilsonpython.png"
      width="100%" alt="Python Certificate"/>
 <br/>
 <b>Python</b>
